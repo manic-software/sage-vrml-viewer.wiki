@@ -55,7 +55,7 @@ O | Enlarge origin sphere
 I | Move origin out
 K | Move origin in 
 
-If you find that the keyboard shortcuts are not working, it's probably because the `focus' is not on the 3d display.  Hit `Tab' to shift the focus, or click on the 3d display.
+If you find that the keyboard shortcuts are not working, it's probably because the 'focus' is not on the 3d display.  Hit `Tab' to shift the focus, or click on the 3d display.
 
 ## Recording what you see
 
