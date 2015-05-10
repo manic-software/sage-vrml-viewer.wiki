@@ -1,6 +1,6 @@
 # See A Geant Event (SAGE)
 
-If this code impresses you, and your business has custom software development needs, please consider [Manic Software](http://www.manicsoftware.co.uk).
+If this code impresses you, and your business has custom software development needs, please consider [Manic Software](mailto:info@menicsoftware.co.uk).
 
 ## Introduction
 
