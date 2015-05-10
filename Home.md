@@ -7,7 +7,7 @@ If this code impresses you, and your business has custom software development ne
 This document is a work in progress, but I thought something was better than nothing.
 
 SAGE (See A Geant Event) is an event viewer for Geant4
-It reads \texttt{wrl} (VRML) files containing tracks and detector components and displays them.
+It reads wrl (VRML) files containing tracks and detector components and displays them.
 The display is based on OpenGL and performs better on decent graphics cards.  Performance suffers on slow graphics cards and over X-Window forwarding, but it should still work well enough.
 
 ![SAGE gui](http://www.manicsoftware.co.uk/sage/gui.png)
